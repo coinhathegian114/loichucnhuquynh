@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gửi đến bạn</title>
+  <link rel="stylesheet" href="./style2.css" />
+</head>
+<body>
+<!-- POPUP INTRO -->
+<div class="intro-popup" id="introPopup">
+  <div class="intro-box">
+    <img src="./Quynhh (1).jpg" class="intro-img">
+    <h2>Chào đại ca</h2>
+    <p>Em mún gửi đến đại ca cute trong ảnh phía trên ạ</p>
+    <button id="startBtn">Ocee Em</button>
+  </div>
+</div>
+
+  <!-- Video nền -->
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="./Quynhh (1).mp4" type="video/mp4">
+  </video>
+
+  <!-- Lớp phủ làm tối -->
+  <div class="overlay"></div>
+
+  <!-- Hiệu ứng hạt -->
+  <canvas id="particles"></canvas>
+
+  <!-- Nội dung -->
+  <div class="container">
+    <div class="card">
+      <h1 class="title">Nói nhìu thành HÂM, gọn lại tí </h1>
+      <div id="text"></div>
+      <button id="replay">Đọc lại </button>
+      <button id="nextPage">Quay Lại Thiệp</button>
+
+    </div>
+  </div>
+
+  <script src="./script2.js"></script>
+  <div class="cursor-light" id="cursorLight"></div>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+
+.menu-links{
+    margin-top:40px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+    position:relative;
+    z-index:2;
+}
+
+
+.menu-btn{
+    width:220px;
+    text-align:center;
+    padding:12px;
+    background:linear-gradient(45deg,#ff0000,#cc0000);
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:bold;
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+    transition:all 0.3s ease;
+}
+
+.menu-btn:active{
+    transform:scale(0.95);
+}
+
+html,body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    background:linear-gradient(135deg,#8b0000,#B22222,#00b7ff);
+}
+
+
+/* Lớp ánh sáng vàng */
+.light{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle at center, rgba(255,215,0,0.25), transparent 70%);
+    animation:lightMove 12s linear infinite;
+    pointer-events:none;
+     z-index:0;
+}
+
+@keyframes lightMove{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+
+/* Hoa đào */
+.flower{
+    position:fixed;
+    animation:fall linear infinite;
+    pointer-events:none;
+    z-index:1;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(0) rotate(0deg);
+    }
+    to{
+        transform:translateY(120vh) rotate(360deg);
+    }
+}
+
+/* Đèn lồng */
+.lantern{
+    position:fixed;
+    font-size:40px;
+    animation:swing 3s ease-in-out infinite alternate;
+    z-index:1;
+}
+
+@keyframes swing{
+    0%{transform:rotate(-6deg);}
+    100%{transform:rotate(6deg);}
+}
+
+/* Hạt vàng */
+.sparkle{
+    position:fixed;
+    width:6px;
+    height:6px;
+    background:gold;
+    border-radius:50%;
+    animation:blink 1.5s infinite alternate;
+    z-index:1;
+}
+
+@keyframes blink{
+    from{opacity:0.3;}
+    to{opacity:1;}
+}
+.title{
+    position:fixed;
+    top:20px;
+    width:100%;
+    text-align:center;
+    font-family:'Pacifico', cursive;
+    font-size:28px;
+    color:gold;
+    letter-spacing:2px;
+    text-shadow:
+        0 0 10px gold,
+        0 0 20px orange,
+        0 0 30px red;
+    animation:glow 2s ease-in-out infinite alternate;
+    pointer-events:none;
+    z-index:1000;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+            0 0 5px gold,
+            0 0 10px orange;
+    }
+    to{
+        text-shadow:
+            0 0 20px gold,
+            0 0 30px orange,
+            0 0 40px red;
+    }
+}
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,0.4);  /* lớp tối */
+    backdrop-filter:blur(8px);  /* làm mờ nền */
+    -webkit-backdrop-filter:blur(8px);
+
+    z-index:9999;
+}
+.box{
+    width:85%;
+    max-width:350px;
+    background:rgba(222, 240, 240, 0.6);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(148, 16, 236, 0.7);
+    backdrop-filter:blur(8px);
+}
+
+#challenge{
+    display:none;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    text-align:center;
+}
+
+button{
+    margin-top:10px;
+    padding:8px 18px;
+    border:none;
+    border-radius:10px;
+    background:gold;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.message{
+    margin-top:8px;
+    font-size:18px;
+    color:rgb(0, 0, 0);
+}
+.paper-container{
+    margin-top:120px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    position:relative;
+    z-index:2;
+}
+
+
+.paper{
+    width:75%;          /* nhỏ lại */
+    max-width:320px;    /* giới hạn tối đa */
+    background:#fff8dc;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.4);
+    position:relative;
+    transform:rotate(-1deg);
+}
+
+
+/* Hiệu ứng giấy hơi xoay nhẹ */
+.paper{position:relative;
+    transform:rotate(-1deg);
+}
+
+/* Ghim giấy cute */
+.paper::before{
+    content:"📌";
+    position:absolute;
+    top:-15px;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:24px;
+}
+
+/* Tiêu đề trong giấy */
+.paper h3{
+    margin:0 0 10px 0;
+    text-align:center;
+    color:#b30000;
+}
+.paper-img{
+    position:absolute;
+    bottom:10px;
+    right:10px;
+    width:70px;
+    height:auto;
+    opacity:0.9;
+    pointer-events:none; /* không ảnh hưởng click */
+}

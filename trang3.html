@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Future With You</title>
+  <link rel="stylesheet" href="./style3.css">
+</head>
+<body>
+
+<!-- VIDEO BACKGROUND -->
+<video autoplay muted loop playsinline class="bg-video">
+  <source src="./Quynhh (2).mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="container">
+  <h1>Mong nhỏ nhẹ thoi, k là tui ảo tưởng nứa</h1>
+  <div class="subtitle">Mong ước với cái Chị này nè</div>
+
+  <div class="card-frame">
+
+  <div class="image-wrap">
+    <img src="./Quynhh (1).jpeg" alt="future photo">
+  </div>
+
+  <div class="card-content">
+    <h2>🌌 Tương lai với chị phía trên kia</h2>
+    <p>
+     Điều mà tui mong trong tương lai nó nằm trong này
+
+      
+    </p>
+
+    <button class="open-btn" onclick="openWish(0)">
+     Chị bấm Đây
+    </button>
+  </div>
+
+</div>
+
+</div>
+
+<div class="popup" id="popup">
+  <div class="card">
+    <h2 id="wishTitle"></h2>
+    <p id="wishText"></p>
+    <button class="close-btn" onclick="closeWish()">Đóng</button>
+  </div>
+</div>
+<button class="next-btn" onclick="goNext()">
+  Hết òi đếy
+</button>
+<div class="footer">
+  Ảo tưởng của Còi
+</div>
+
+<script src="./script3.js"></script>
+</body>
+</html>
